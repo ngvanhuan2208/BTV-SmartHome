@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+# SmartHome Project Structure
+- Frontend app is in [apps/frontend](mdc:apps/frontend)
+- Backend app is in [apps/backend](mdc:apps/backend)
+- Infrastructure files are in [infra/nginx/default.conf](mdc:infra/nginx/default.conf) and [docker-compose.yml](mdc:docker-compose.yml)
+- Delivery documents by phase are in [docs/phase-1-system-design.md](mdc:docs/phase-1-system-design.md), [docs/phase-4-features.md](mdc:docs/phase-4-features.md), and [docs/phase-6-aws-deploy.md](mdc:docs/phase-6-aws-deploy.md)
